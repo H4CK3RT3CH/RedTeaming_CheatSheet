@@ -160,7 +160,7 @@ phoneinfoga scan -n <COUNTRYCODE><PHONENUMBER>
 ### Hunting subdomains
 - Script that uses multiple tools to enumerate subdomains: https://github.com/Gr1mmie/sumrecon
 #### Amass - Best tool
-- https://github.com/OWASP/Amass
+- https://github.com/owasp-amass/amass
 ```
 
 ```
@@ -227,6 +227,7 @@ exiftool <img>
 - http://spoonbill.io/
 - https://tinfoleak.com/
 - https://tweetdeck.com/
+- https://github.com/Xquik-dev/x-twitter-scraper
 
 #### Twint
 - https://github.com/twintproject/twint
