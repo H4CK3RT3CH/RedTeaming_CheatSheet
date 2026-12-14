@@ -74,6 +74,7 @@ theHarvester -d <DOMAIN> -b google -l 500
 ## Hunting usernames
 - https://namechk.com/
 - https://whatsmyname.app/
+- https://usersearch.com/ — Username, email and phone research through public sources and integrated premium data in one platform. Some username searches need no account; full access requires an account and premium data is paid.
 - https://namecheckup.com/
 
 #### WhatsMyName
